@@ -1,0 +1,43 @@
+{
+  "common": {
+    "stays": "Stays",
+    "flights": "Flights",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "notFound": "Page not found",
+    "backHome": "Back to home",
+    "language": "Language",
+    "connectWallet": "Connect Wallet",
+    "disconnect": "Disconnect"
+  },
+  "home": {
+    "title": "Home",
+    "description": "Welcome to our Next.js DApp with full SEO and Web3 integration.",
+    "heading": "Next.js Base",
+    "subtitle": "SEO-optimized Next.js project with Web3 hooks powered by Viem."
+  },
+  "seo": {
+    "siteName": "My DApp",
+    "defaultDescription": "A Next.js DApp with Web3 integration powered by Viem"
+  },
+  "header": {
+    "menu": "Menu",
+    "navigation": "Navigation"
+  },
+  "footer": {
+    "description": "SEO-optimized Next.js project with Web3 integration.",
+    "quickLinks": "Quick Links",
+    "resources": "Resources",
+    "docs": "Documentation",
+    "github": "GitHub",
+    "support": "Support",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "404 - Not Found",
+    "heading": "404",
+    "description": "The page you're looking for doesn't exist."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "common": {
+    "stays": "Chỗ ở",
+    "flights": "Chuyến bay",
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "notFound": "Không tìm thấy trang",
+    "backHome": "Về trang chủ",
+    "language": "Ngôn ngữ",
+    "connectWallet": "Kết nối ví",
+    "disconnect": "Ngắt kết nối"
+  },
+  "home": {
+    "title": "Trang chủ",
+    "description": "Chào mừng đến với DApp Next.js với SEO đầy đủ và tích hợp Web3.",
+    "heading": "Next.js Base",
+    "subtitle": "Dự án Next.js tối ưu SEO với Web3 hooks chạy bằng Viem."
+  },
+  "seo": {
+    "siteName": "My DApp",
+    "defaultDescription": "DApp Next.js với tích hợp Web3 sử dụng Viem"
+  },
+  "header": {
+    "menu": "Menu",
+    "navigation": "Điều hướng"
+  },
+  "footer": {
+    "description": "Dự án Next.js tối ưu SEO với tích hợp Web3.",
+    "quickLinks": "Liên kết nhanh",
+    "resources": "Tài nguyên",
+    "docs": "Tài liệu",
+    "github": "GitHub",
+    "support": "Hỗ trợ",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "rights": "Bảo lưu mọi quyền."
+  },
+  "notFound": {
+    "title": "404 - Không tìm thấy",
+    "heading": "404",
+    "description": "Trang bạn tìm không tồn tại."
+  }
+}
